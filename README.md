@@ -14,14 +14,7 @@ Grab the latest official release directly from the [**Releases**](https://github
 2. On first launch it installs cleanly into `%LOCALAPPDATA%\Doomsday Client` and updates automatically when new releases ship.
 3. Sign in with your **official Microsoft account** (Microsoft OAuth — Doomsday never asks for or sees your password), choose your Minecraft version, and press **Launch Game**.
 
-> **Windows SmartScreen note:** Because Doomsday Client is an independent open-source client without a paid EV code-signing certificate yet, Windows may display *"Windows protected your PC"* on first run. Click **More info → Run anyway**, and feel free to verify the SHA-256 checksum or scan the release on [VirusTotal](https://www.virustotal.com/gui/file/1b8b7808cb7ae8703c877e11d4941ed3ab5c7c0e1213d493edfe735558a0fcfa).
-
-## Verification (v1.32)
-
-| File | SHA-256 |
-| --- | --- |
-| `Doomsday-Client.exe` | `1b8b7808cb7ae8703c877e11d4941ed3ab5c7c0e1213d493edfe735558a0fcfa` |
-| `Doomsday-Client-v1.32-Source.zip` | `249d040dcdfd9aac3a0dcd8e61c65ad6f00cbceabb25725cd52127b25247c536` |
+> **Windows SmartScreen note:** Because Doomsday Client is an independent open-source client without a paid EV code-signing certificate yet, Windows may display *"Windows protected your PC"* on first run. Click **More info → Run anyway**, and feel free to scan the release on [VirusTotal](https://www.virustotal.com/gui/file/1b8b7808cb7ae8703c877e11d4941ed3ab5c7c0e1213d493edfe735558a0fcfa).
 
 ## License & Attribution
 
