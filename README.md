@@ -14,7 +14,7 @@ Grab the latest official release directly from the [**Releases**](https://github
 2. On first launch it installs cleanly into `%LOCALAPPDATA%\Doomsday Client` and updates automatically when new releases ship.
 3. Sign in with your **official Microsoft account** (Microsoft OAuth — Doomsday never asks for or sees your password), choose your Minecraft version, and press **Launch Game**.
 
-> **Windows SmartScreen note:** Because Doomsday Client is an independent open-source client without a paid EV code-signing certificate yet, Windows may display *"Windows protected your PC"* on first run. Click **More info → Run anyway**, and feel free to scan the release on [VirusTotal](https://www.virustotal.com/gui/file/c4c7261d594397d1e11dcc91c6621fb6b389441a82e0c02c0fce987e8484b0bf).
+> **Windows SmartScreen note:** Because Doomsday Client is an independent open-source client without a paid EV code-signing certificate yet, Windows may display *"Windows protected your PC"* on first run. Click **More info → Run anyway**, and feel free to scan the release on [VirusTotal](https://www.virustotal.com/gui/file/4383e498005e55ffc43df545b0e70fb941d128bc911e8a48f2fdaf9986f3bf58).
 
 ## What's New (v1.33)
 
@@ -25,7 +25,7 @@ Grab the latest official release directly from the [**Releases**](https://github
   - *Open Right Shift -> Mods -> Nametags to toggle Text shadow.*
 - Fixed the player model rendering inside-out (with capes drawing over armor) in the inventory screen across 1.7.10, 1.8.9, 26.2, and 26.4.1.
 - Decluttered mod settings across all versions into cleaner sections with a single collapsible Advanced drawer, aligned header controls and tooltips, updated the title screen version pill divider to white, and added a quick Join Discord button beside the title screen background switcher.
-- Fixed Minecraft 26.2 and 26.4.1 startup crashes, made capes appear immediately on the first frame, cleaned up old capes, and renamed the Christmas Tree cape.
+- Fixed Minecraft 26.2 and 26.4.1 startup crashes, made capes appear immediately on the first frame, cleaned up old capes, and added the new animated Christmas Corgi and Christmas Capybara Gift capes.
 - Fixed Friends online status staying stuck on your last server after disconnecting or closing the game, removed the automatic PC-username offline account on first launch, and fixed white flickering on the launcher Capes tab during updates.
 
 See [`patch-notes.txt`](patch-notes.txt) for the full changelog.
