@@ -14,7 +14,7 @@ Grab the latest official release directly from the [**Releases**](https://github
 2. On first launch it installs cleanly into `%LOCALAPPDATA%\Doomsday Client` and updates automatically when new releases ship.
 3. Sign in with your **official Microsoft account** (Microsoft OAuth — Doomsday never asks for or sees your password), choose your Minecraft version, and press **Launch Game**.
 
-> **Windows SmartScreen note:** Because Doomsday Client is an independent open-source client without a paid EV code-signing certificate yet, Windows may display *"Windows protected your PC"* on first run. Click **More info → Run anyway**, and feel free to scan the release on [VirusTotal](https://www.virustotal.com/gui/file/65ad596a1baefd54c2df742876cb1287b1fa19f88011a743202fcad82b8821ca).
+> **Windows SmartScreen note:** Because Doomsday Client is an independent open-source client without a paid EV code-signing certificate yet, Windows may display *"Windows protected your PC"* on first run. Click **More info → Run anyway**, and feel free to scan the release on [VirusTotal](https://www.virustotal.com/gui/file/ab2487b52a1030d174b6dbd6304c9362b79541da4b65d38ea3d26ece8da5d84e).
 
 ## What's New (v1.33)
 
@@ -24,7 +24,7 @@ Grab the latest official release directly from the [**Releases**](https://github
 - Enabled drop shadows on nametags by default across all versions, with a Text shadow toggle inside the Nametags module to turn it off or on anytime.
   - *Open Right Shift -> Mods -> Nametags to toggle Text shadow.*
 - Fixed the player model rendering inside-out (with capes drawing over armor) in the inventory screen across 1.7.10, 1.8.9, 26.2, and 26.4.1.
-- Decluttered mod settings across all versions into cleaner sections with a single collapsible Advanced drawer, aligned header controls and tooltips, and updated the title screen version pill divider to white.
+- Decluttered mod settings across all versions into cleaner sections with a single collapsible Advanced drawer, aligned header controls and tooltips, updated the title screen version pill divider to white, and added a quick Join Discord button beside the title screen background switcher.
 - Fixed Minecraft 26.2 and 26.4.1 startup crashes, made capes appear immediately on the first frame, cleaned up old capes, and renamed the Christmas Tree cape.
 - Fixed Friends online status staying stuck on your last server after disconnecting or closing the game, removed the automatic PC-username offline account on first launch, and fixed white flickering on the launcher Capes tab during updates.
 
