@@ -1,0 +1,238 @@
+; The patch notes of Doomsday Client. The launcher shows them once after an update, when the first # title is a new one.
+; Newest update on top. A line with # is the title, - is something new, > says how it works. Lines with ; are not shown.
+; Only what players notice belongs here (new mods, menus, HUDs, capes...), not fixes for the owner or developers.
+
+# Version 1.32 - Redesigned Title Screen, In-Game Mod Menu & Prism HUD
+- Redesigned the title screen across 1.7.10, 1.8.9, 26.2, and 26.4.1 in the Emerald Split obsidian-and-green theme matching the in-game menu, with Singleplayer and Multiplayer buttons, an always-visible Quick Connect panel for your top 3 recent servers, a live patch status pill next to your version, a clickable username account switcher in the top left, and a compact obsidian bottom dock for Cosmetics (shirt icon), Settings, and Friends.
+> Click your username in the top-left corner of the title screen to switch accounts quickly.
+- Redesigned the in-game mod menu and Settings pages with a fixed-position dark obsidian window, "Doomsday Client" header with live patch version and "Up to date" badge, an easy-access "Edit HUD" pill, bigger mod editor cards with quick gear icons, and spacious readable obsidian-charcoal cards across General, Performance, Appearance, and Keybinds.
+> Click any mod card to expand its settings inline (Size slider, checkboxes, keybind pills, color swatches, and Reset), or right-click a card to toggle it on or off.
+- Removed the TPS mod (Zoom now takes its place in the grid) and cleaned up the Doomsday "D" nametag and tab-list badge by removing its drop shadow and leveling its size cleanly with player usernames.
+- Updated the live HUD boxes with clean, plain smoked dark backgrounds (no extra edge bar or forced border).
+- Added Faction Rally (/f rally) customization inside Waypoints so you can customize the rally waypoint's size, color, opacity, background, marker, and beam on any HCF server.
+> Open Right Shift -> Mods -> Waypoints -> Faction Rally (/f rally) and toggle Custom rally style on.
+
+# Version 1.31 - New Launcher & Redesigned In-Game Menu
+- Fresh launcher redesign with a forest-green glow, a blush-pink Play button, a floating icon dock, and a matching glass Patch Notes screen.
+- Redesigned Right Shift menu: pressing Right Shift opens your live HUD editor with quick buttons for Mods, Emotes, and Cosmetics, plus cleaner Settings (General, Performance, and Doomsday-only Keybinds) and simplified Mod Options pages.
+> Click any mod card to open its settings, or click Enabled/Disabled to toggle it on or off.
+- Glass is now the default menu look, and switching themes tints the glass menu without changing your main menu.
+- Tidied up the Cosmetics cape list, grouped Doomsday capes together, and hid held items during most emotes (except Naruto Run, Floss, and T Pose).
+- Fixed Team HUD bouncing up and down while moving it in the HUD editor.
+
+# Version 1.30 - Performance & Team HUD Marker Controls
+- Fixed "Hide arrows in the ground" and "Hide arrows in flight" in Video Settings > Performance (1.7.10 and 1.8.9): hidden arrows now also hide their fire, shadow, and hitbox (including on multiplayer servers where ground-arrow state is not synced), and the button label now reads cleanly without cutting off.
+- Performance settings polish (1.7.10 and 1.8.9): Block entity distance now also limits beacons, Glint distance 0 reliably removes glint on all other entities at any range, and Entity detail / Nametag distances consistently measure from the active camera.
+- Team HUD > Team View marker controls (1.7.10 and 1.8.9): added Marker size (0.25x–2.0x), Marker opacity (10%–100%), Show distance label, and Show name label so you can scale down or dim teammate markers and labels.
+> Open Right Shift > Mods > Team HUD and scroll to the Team View section to adjust Marker size, Marker opacity, or toggle the distance and name labels.
+- Fixed server waypoints (Apollo, such as `/f rally`, Outpost, Glowstone) not rendering their vertical beam when "Show beams" is enabled (1.7.10 and 1.8.9).
+
+# Version 1.29 - Animated Holiday, Galaxy & Crossword Capes
+- 8 new original animated capes in Cosmetics (across 1.7.10, 1.8.9, 26.2 and 26.4.1): Animated Christmas Tree, Christmas Kitten Gift, Doomsday Red Galaxy, Doomsday Blue Galaxy, Doomsday Purple Galaxy, Doomsday Pink Galaxy, Doomsday Black Galaxy, and Doomsday Crossword.
+> Preview any of the new animated capes live in the launcher's Cosmetics page or in-game Cosmetics menu.
+
+# Version 1.28 - Minecraft 26.2
+- Minecraft 26.2 is now supported alongside 1.7.10, 1.8.9 and 26.4.1, with both OpenGL and Vulkan renderers.
+> Pick 26.2 in the version menu beside Launch Game. Your existing Doomsday settings carry over on the first start.
+- Full Doomsday Client suite on 26.2: includes the Doomsday title screen, Right Shift menu, Pause menu Mods button, HUD Editor, all HUD & visual mods (FPS, CPS with separator line, Keystrokes, Coordinates, Direction, Ping, Armor status with Left/Right numbers, Potion status, Potion Counter with Speed & Fire Resistance, Item Counter, Togglesprint, Reach, Speed, Memory, Clock, Server address, Stopwatch, Saturation, Scoreboard, Bossbar, Zoom, Freelook, Fullbright, Time Changer, Weather, Fog Control, Nametags, Hitboxes, Crosshair, BetterHurtCam, FOVChanger with 150 FOV & Sprint FOV increase, Enchantment Glint, Block Overlay, Waypoints), 1-Click Performance Presets, Cosmetics (including animated & OptiFine capes), Emotes, and Friends (Shift + Tab).
+- Automatic performance mods for 26.2: Sodium, Lithium, FerriteCore, Fabric API, Entity Culling, More Culling (with Cloth Config), BadOptimizations, Dynamic FPS, and ImmediatelyFast (on OpenGL) install automatically.
+
+# Version 1.27 - Animated Capes, Enchantment Glint & Visual Upgrades
+- 1-Click Performance Presets (1.7.10, 1.8.9 and 26.4.1): pick Off, Low, Medium, or High in a single click under Right Shift > Preferences > Performance (and Video Settings > Performance on 1.7.10/1.8.9) to directly apply the optimal settings for each tier across render/simulation distance, VSync/Max FPS, smooth lighting, clouds, shadows, culling, entity/block/item/nametag/glint distances, particles, Windows priority/low latency, and live engine switches (Argentum OpenGL, Astatine Vulkan, and Sodium on 26.4.1) without ruining the look of the game.
+> Every setting you had before is saved automatically — switching back to Off restores your exact previous configuration.
+- Animated capes: owners can now add animated capes from GIFs, vertical Minecraft/OptiFine sprite-sheet PNGs (with optional `.mcmeta`), ZIP frame packs, or multi-selected PNG/JPG frame images, with live animation previews, exact FPS/speed controls (2–50 FPS), automatic 8 MB size fitting, and `ANIM` badges on the Owner and Cosmetics pages.
+> In the launcher's Owner page, click ADD ANIMATED (or drop GIFs, sprite sheets, or ZIPs into the New Capes folder). Pick an animated cape and click SPEED anytime to adjust its playback speed.
+- Enchantment Glint (1.7.10, 1.8.9 and 26.4.1): replaces No Glint and 1.7 Glint with one card that lets you toggle glint on/off (plus 1.8/1.7 style on 1.8.9), choose where it shows (hand/inventory vs players/armor/dropped items), and customize its color, strength, speed, and toggle key.
+> Existing No Glint and 1.7 Glint settings carry over automatically.
+- Upgraded Motion Blur (1.8.9 and 1.7.10): faster Vulkan blur, FPS-independent trail length with "Trail tuned for (fps)" and "Blend every Nth frame", separate hand blur strength (0–10), menu hand fix, and smooth block-hits (compatible with 1.7 Animations).
+- Replay & visual fixes (1.8.9 and 1.7.10): replay waypoints, Team View, Apollo nametags, held items, hand animations, and replay Keystrokes now stay accurate across timeline jumps and renders.
+- Visual & rendering fixes: added Item Stitching in 1.8.9 Video Settings > Quality to close tiny see-through lines on flat items, fixed nametags cutting holes through glass/ice behind them and kept distant nametags legible, reduced animated texture FPS/memory overhead (including animated hotbars), optimized 1.7.10 HD held items and enchanted gear, fixed Schematica left-click after placing blocks and shader previews, and fixed inventory hotbar/drop keys on non-US keyboard layouts.
+- Small HUD & options upgrades (1.7.10, 1.8.9 and 26.4.1): CPS HUD now draws a crisp separator line between L/R CPS with a "Line in the middle" toggle, Potion Counter HUD now centers text cleanly inside a balanced box (horizontally and vertically, plus Speed & Fire Resistance counting on 26.4.1 too), Armor status HUD now lets you put durability numbers on the Left or Right side of the armor icons ("Numbers side"), FOV goes up to 150 with a new Sprint FOV increase slider in FOVChanger (plus 1% sensitivity & arrow-key stepping on 1.7.10/1.8.9), and the Esc pause menu includes a Mods button (with a Doomsday / Minecraft pause menu switch in Settings > Appearance on 1.7.10/1.8.9).
+- Switched the default garbage collector on Java 25 from ZGC to tuned low-pause G1GC (with dynamic agent loading enabled) across 1.7.10, 1.8.9 and 26.4.1 to prevent native `bad zpointer` JVM crashes with external native overlays and agents.
+> You can still pick another garbage collector under Settings > Java arguments if you prefer.
+
+# Version 1.26 - OpenGL Performance Upgrade
+- Faster 26.4.1 OpenGL: ImmediatelyFast (batched HUD, text and item drawing) plus Entity Culling, More Culling, BadOptimizations and Dynamic FPS now load automatically for 26.4.1. The OpenGL-only part stays out of the Vulkan renderer.
+> More Culling needs Cloth Config, which is downloaded for you.
+- Smoother OpenGL drivers on NVIDIA: the Doomsday Client profile now also asks for Threaded Optimization, Prefer Maximum Performance and 1 pre-rendered frame for OpenGL.
+> Only Doomsday's own Java is affected, never your other programs.
+- 1.8.9 FPS Boost does more: Low, Medium and High now also defer chunk updates, skip chunk fade-in, cull hidden block faces and particles, animate only visible textures, stop sorting see-through faces (Medium and High) and cull leaves (Fast on Medium, Solid on High).
+> Turning FPS Boost off puts every one of these back. New Leaf culling row in Video Settings > Performance.
+- Fast 2D items (1.8.9 and 1.7.10): dropped items can be drawn as one flat copy that faces you instead of several 3D copies.
+> Find it in Video Settings > Performance. FPS Boost High switches it on and Off puts it back.
+- 1.7.10 gets Fast leaf culling: faces between neighbouring leaf blocks are no longer drawn, even on Fancy leaves, so forests cost far fewer draws. FPS Boost Medium and High switch it on.
+- 1.7.10 Lazy chunk loading no longer delays a block you place or break close to you, and 1.7.10 now has the Async Logger mod for less log lag.
+
+# Version 1.25 - Performance, Cosmetics & New Mods
+- Big FPS & smoothness upgrade: faster in-game rendering across 1.7.10, 1.8.9 and 26.4.1, plus Generational ZGC / low-pause GC tuning for fewer stutters.
+- Vulkan FPS fix & tuning: FPS is no longer stuck at double your monitor's refresh rate (e.g. 720 on 360 Hz or 800 on 400 Hz), Low Latency now costs almost no FPS, and extra Vulkan terrain/present optimizations (near greedy meshing, aggressive leaf LOD, reduced Windows present overhead) are enabled automatically.
+- FPS Boost & Entity Distance: new one-switch FPS Boost (Off / Low / Medium / High) and Entity Distance slider in Options > Video Settings > Performance.
+> Turning FPS Boost off puts your previous settings right back.
+- New mods & HUDs: Mouse Sensitivity (enter your DPI and target cm/360), TPS HUD box, and Clock HUD box.
+- Keep open when warped: your chat (including what you were typing) and menus stay open when switching lobbies.
+> Chests and containers still close. Toggle it in Mods > Screen Tweaks.
+- Vanilla Home Screen option: switch between Doomsday's title screen and Minecraft's classic title screen with a Doomsday corner mark.
+> Find it under Settings > Preferences > Home screen.
+- Redone Doomsday capes (Owner, Partner, Admin, Developer, Friend, Media, Original) and two new emotes: Naruto Run and Woah.
+- Cleaner mod list & HUD polish: combined 1.7 Glint into 1.7 Animations, moved Emotes settings into the right-click wheel menu, updated Coordinates direction layout, and updated Potion Counter to show "34 pots".
+
+# Version 1.24 - Admins
+- New role: Admin, with a dark red Doomsday logo beside the name.
+- New cape: Admin, in the same dark red.
+
+# Version 1.23 - Friends
+- New role: Friend, with a navy blue Doomsday logo beside the name.
+- New cape: Friend, in the same navy blue.
+
+# Version 1.22 - All Doomsday
+- Menus, messages, recordings and reports now say Doomsday everywhere. Your settings and keybinds stay as they are.
+
+# Version 1.21 - Tidier Cosmetics
+- The Cosmetics list is shorter, in the game and in the launcher: a few special capes only show once they are yours.
+
+# Version 1.20 - Smoother emotes
+- Griddy is all new: high-knee steps, arm swings and the goggles, with elbows, knees and back that really bend.
+- Floss is smooth now, without the little stops.
+- The emote wheel shows a still figure and the name of each emote, so you know what you are clicking on.
+- Change your wheel right where it is: add, remove and move emotes without opening Cosmetics.
+> Open the wheel and hold right click on the middle. Click an emote to add it or take it off, or drag it to the place you want.
+
+# Version 1.19 - Emotes
+- Emotes are here, in all three Minecraft versions: Griddy, 67, T Pose, Floss, Boy and Dab. Everyone on Doomsday Client sees them.
+> Hold B, point at an emote on the wheel and let go. Or tap B and click one. The middle of the wheel stops it. Change the key under Right Shift, Keybinds.
+- You can walk, run and jump while you emote. Pick another emote and it starts right away.
+> Sneaking, hitting or using an item ends an emote.
+- Cosmetics has two parts now: Capes and Emotes. Look at every emote there and choose its place on your wheel.
+> Emotes are locked until you are given them, like capes.
+- 22 new capes in Cosmetics: 14 countries and 8 themes.
+
+# Version 1.18 - See-through friends list
+- The friends list can be see-through now: a tinted glass panel with the game showing behind it.
+> Open the list with Shift + Tab, press the gear at the top and pick See-through or Normal. If you had Transparent on, you get See-through.
+- The line at the bottom of the friends list is gone, so there is more room for friends.
+- "Armour" is spelled "Armor" everywhere.
+> Your settings for Armor status and the other mods stay as they were.
+
+# Version 1.17 - Friends with Shift + Tab
+- Shift + Tab opens your friends list, in the game and on the main menu. Press it again to close it.
+> Pick another key or combination under Right Shift, Keybinds, or in the friends list itself: the gear at the top, then Key. The Friends tab in the Right Shift menu and the Friends button in the pause menu are gone.
+- Friends is on Minecraft's main menu now, beside Skins.
+- The friends list can have a transparent background, so you see the game behind it.
+> Press the gear at the top of the friends list and pick Normal or Transparent. The switch for pop-ups is there too.
+- These mods are gone: Combat 1.7 Feel, the Hypixel mods, Bed Wars HUD, Bed Wars Stats, Build Height, Build Guides, Combo, Containers, Jump Reset, Inventory, Nick Hider, Paper Doll, Snap Tap, Kill Effects, Techniques and TNTCountdown.
+> Your settings for all the other mods stay as they were.
+- "Colour" is spelled "Color" everywhere.
+
+# Version 1.16 - Friends in the game
+- Your friends and messages are in the game now, in all three Minecraft versions: press J.
+> See who is online and where they play, add friends, accept requests, write to them and join their server. J or Escape closes it. Change the key under Right Shift, Keybinds. Friends is also in the pause menu (1.7.10 and 1.8.9) and in the Right Shift menu.
+- A small card at the top right tells you when a friend writes, comes online or sends you a request.
+> Turn them off with Pop-ups at the bottom of the friends list.
+- You can move the launcher around: drag it anywhere that is not a button.
+- Every account keeps its own list of worn skins. Skins no longer show up on your other accounts.
+- Tidier launcher: a bigger name at the top left, and just the colored logo beside your name.
+
+# Version 1.15 - Skins in the launcher, faster friends
+- New Skins page: change your skin without starting the game.
+> Open the launcher, Skins on the left. Type a player's name, paste a link or choose a PNG file, look at it from all sides, then WEAR THIS SKIN. Skins you wore are kept there. If you are on a server, join it again to see the new skin.
+- Friend requests, messages and who is online arrive almost at once.
+> Before, the launcher only looked every few seconds. Your own message now shows the moment you press Enter, grey until it is sent.
+
+# Version 1.12 - New launcher with friends
+- The launcher has a completely new look: pages on the left, one big Launch Game button, and the latest patch notes right on the Home page.
+> Pick your Minecraft version and OpenGL or Vulkan in the box beside the button. Collapse the sidebar with Ctrl+B. The video settings are on the Settings page now.
+- Friends: add other Doomsday players by their Minecraft name and see when they are online or in game.
+> Press the add button above the friends list. They get a request and accept it with one click. You need to be signed in with your Microsoft account.
+- Messages: click a friend to write to them.
+> A small card tells you when a friend comes online or writes. Messages are kept for 30 days. While you play they wait for you in the launcher.
+- Join: when a friend plays on a server, the Join button starts your game right on it.
+> The settings button above the list hides your server or shows you as offline. The three dots beside a friend remove or block them.
+- Cosmetics page: see every cape and pick yours before you start the game.
+> Your choice counts for all three Minecraft versions from the next launch.
+
+# Version 1.11 - Newest year first
+- The year capes go from new to old now: 2016, 2015, 2013, 2012, 2011.
+> You find them under Cosmetics in the game, after the Cloudy capes. Everything you own stays yours.
+
+# Version 1.10 - Capes in order
+- The capes are grouped now: Owner, Developer, Partner, Media and Original first, then the Cloudy ones, then the rest.
+> You find them under Cosmetics in the game. The capes you own still come before the locked ones.
+- The Player cape is called Original, and Cloudy Player is Cloudy Original.
+> Only the names changed. You keep every cape you have, and the one you wear stays on.
+- The Minecon capes are just their year: 2011, 2012, 2013, 2015 and 2016.
+
+# Version 1.9 - Simpler cape names
+- The Doomsday capes have short names now: Owner, Developer, Partner, Media and Player.
+> Only the names changed. You keep every cape you have, and the one you wear stays on.
+- The second set is called Cloudy: Cloudy Owner, Cloudy Developer, Cloudy Partner, Cloudy Media and Cloudy Player.
+> You find them under Cosmetics in the game, in the same place as before.
+
+# Version 1.8 - A much smaller exe
+- Doomsday Client.exe is now about 18 MB instead of 49 MB.
+> Files that were in it several times are now in it once, and setting up puts everything back exactly as before. The game, mods, capes and settings are the same.
+
+# Version 1.7 - Updates without a new exe
+- Doomsday Client updates itself: when there is a new version, the launcher tells you and shows what is new.
+> Press UPDATE NOW. It downloads only what changed, restarts as the new version and keeps your account, settings and worlds. You never need a new exe for an update again.
+- Not now? Press LATER and play on.
+> The UPDATE DOOMSDAY CLIENT button on the Home page brings it back, and so does the next start.
+
+# Version 1.6 - Clicks work on 26.4.1
+- The main menu on 26.4.1 takes your clicks again: Singleplayer, Multiplayer and every other button.
+> The newest Minecraft numbers the mouse buttons differently, and Doomsday was waiting for the old number. Nothing to set up, just click.
+- The same fix is in the RSHIFT menu, the HUD editor, Cosmetics and the waypoint list.
+> Left click presses, right click on a mod turns it on or off, as on 1.8.9.
+
+# Version 1.5 - Waypoints on 26.4.1
+- Waypoints work on 26.4.1: a name, the distance and a light beam at every place you mark.
+> Press N to mark where you stand, and M for the list, where you edit, hide or delete them. Every server, world and dimension keeps its own.
+- Waypoint size: make the names, distances and markers bigger or smaller.
+> Press RSHIFT, open Mods, then Waypoints. The slider goes from 0.5 to 3, and 1 is the normal size. The keys, the beam and a waypoint where you die are set there too.
+- Your server waypoints from 1.8.9 or 1.7.10 come along.
+> They are copied the first time you join a world or server on 26.4.1. Waypoints of singleplayer worlds stay with their own version.
+
+# Version 1.4 - The RSHIFT menu on 26.4.1
+- 26.4.1 has the Doomsday main menu, like 1.8.9 and 1.7.10.
+> It also has buttons for what is new in Minecraft: Realms, and at the top right friends, language and accessibility.
+- The RSHIFT menu works on 26.4.1, with 35 mods.
+> Press Right Shift in a world. Click a mod's name to turn it on or off, and its picture for its settings. Your 1.8.9 or 1.7.10 settings for these mods are taken over the first time.
+- Edit HUD on 26.4.1.
+> Press RSHIFT, then Edit HUD. Drag a box to move it, scroll to resize it, right click for its settings.
+- Pick your cape inside 26.4.1.
+> Press RSHIFT, then Cosmetics, or open Cosmetics on the main menu. You no longer need to change it on another version.
+- Profiles, keybinds, themes and preferences are there too.
+> They are on the left side of the RSHIFT menu.
+
+# Version 1.3 - Minecraft 26.4.1
+- The latest Minecraft is here: pick 1.7.10, 1.8.9 or 26.4.1 in the launcher.
+> Choose it under MINECRAFT VERSION, then press PLAY OPENGL or PLAY VULKAN. The first start downloads about 600 MB. Its worlds, settings and server list are its own.
+- Doomsday capes and OptiFine capes show on 26.4.1 too.
+> You wear the cape you picked on 1.8.9 or 1.7.10, and other players on Doomsday see it. To change it, open Cosmetics on one of those versions.
+- FPS mods are built in: Sodium, Lithium and FerriteCore.
+> The RSHIFT menu, the HUD and the other Doomsday mods are only on 1.8.9 and 1.7.10 for now.
+
+# Version 1.2 - Your settings come along
+- Every update and every copy of Doomsday Client on your PC now uses the same settings.
+> Your mods, HUD, keybinds, profiles, waypoints, video settings and server list are taken over by themselves from the copy you played last. 1.8.9 and 1.7.10 each keep their own.
+- Launcher settings come along too, like the memory slider.
+> They are kept in the folder .doomsday-client in your user folder, so they stay even when you delete an old copy. Accounts and worlds are not copied.
+
+# Version 1.1 - Nametag and waypoint sizes
+- Nametag size: make the names over players bigger or smaller.
+> In the game press RSHIFT, open Mods, then Nametags. The slider goes from 0.5 to 3, and 1 is the normal size. It also covers server tags and team markers. Only your own screen changes.
+- Waypoint size: the same for waypoint names, distances and markers.
+> Press RSHIFT, open Mods, then Waypoints.
+- Doomsday Client has its own patch notes.
+> They open once after each update. Read them again any time in the launcher's settings, under WHAT'S NEW.
+
+# Version 1.0 - Doomsday Client
+- Doomsday capes, in 1.8.9 and 1.7.10.
+> Pick one under Cosmetics, in the RSHIFT menu or on the title screen. Capes you have not been given are locked. Other Doomsday players see the one you wear.
+- Each account keeps its own cape.
+> Switch accounts and the cape you chose for that one comes back.
+- New capes arrive without a new download.
+> When you are given one, restart the game and it is in Cosmetics.
+- OptiFine capes show as well.
+> Turn them on or off in Cosmetics. A Doomsday cape you wear goes first.
+- The D logo beside the names of Doomsday players.
+> Its color is their role: green Player, pink Media, gold Partner, cyan Developer, red Owner.
