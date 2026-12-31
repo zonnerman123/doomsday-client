@@ -11,6 +11,7 @@
 - Updated the live HUD boxes with clean, plain smoked dark backgrounds (no extra edge bar or forced border).
 - Added Faction Rally (/f rally) customization inside Waypoints so you can customize the rally waypoint's size, color, opacity, background, marker, and beam on any HCF server.
 > Open Right Shift -> Mods -> Waypoints -> Faction Rally (/f rally) and toggle Custom rally style on.
+- Restyled highlighted buttons and active tabs across the title screen, Cosmetics, Emotes, and Mod Menu with translucent frosted emerald glass pills and crisp non-bold text.
 
 # Version 1.31 - New Launcher & Redesigned In-Game Menu
 - Fresh launcher redesign with a forest-green glow, a blush-pink Play button, a floating icon dock, and a matching glass Patch Notes screen.
