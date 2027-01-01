@@ -2,6 +2,14 @@
 ; Newest update on top. A line with # is the title, - is something new, > says how it works. Lines with ; are not shown.
 ; Only what players notice belongs here (new mods, menus, HUDs, capes...), not fixes for the owner or developers.
 
+# Version 1.34 - Classic Motion Blur & Matching Themes
+- Added Motion Blur to 26.2 and 26.4.1.
+- Reworked Motion Blur on 1.8.9 and 1.7.10 to feel like the classic PvP clients, with a Classic trail and a Smooth blend mode.
+- Simplified its settings to Mode, Amount and Blur while in menus, with everything else under Advanced.
+> Open Right Shift -> Mods -> Motion Blur. On 1.8.9 and 1.7.10, turn on Same trail at any FPS under Advanced for the old trail length.
+- Your theme now also colors the Doomsday logo, the Right Shift menus and the Cosmetics screen.
+> Open Right Shift -> Settings -> Appearance to pick a theme.
+
 # Version 1.33 - Multi-Account Support, Menu Polish & Inventory Fix
 - Added dual-client support so you can run up to 2 Doomsday Client instances at the same time on different Minecraft accounts.
 - Enabled drop shadows on nametags by default across all versions, with a Text shadow toggle inside the Nametags module to turn it off or on anytime.
