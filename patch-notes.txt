@@ -1,15 +1,13 @@
 ; The patch notes of Talon Client. The launcher shows them once after an update, when the first # title is a new one.
 ; Newest update on top. A line with # is the title, - is something new, > says how it works. Lines with ; are not shown.
-; Only what players notice belongs here (new mods, menus, HUDs, capes...), not fixes for the owner or developers.
+; Only what players notice belongs here (new mods, menus, HUDs, cosmetics, FPS improvements...). Never mention internal changes, rebrands, or old names. List new cosmetics with "New cosmetics available:".
 
-# Version 1.37 - Talon Client Rebrand
-- Rebranded Doomsday Client to Talon Client with a new crimson red theme, logo, launcher design, and Discord Rich Presence across all four Minecraft versions.
-- Redesigned all rank capes (Owner, Admin, Moderator, Early Access, YouTuber, and Talon) with a darker soft-blurred monogram pattern and matching rank nametag icons.
-- Replaced the older Galaxy capes with four new animated space capes (Crimson Rift, Cyan Rift, Pink Rift, and Obsidian Stardust), updated the animated Word Search cape to red and white spelling TALON, and added a swapped Word Search White cape.
-- Added four new animated Talon logo capes: Reactor, Synthwave, Sakura, and Aurora.
-- Added two new emotes: Wave and Se Me Nota.
-- Logos now have a soft shadow that gives them depth.
-> Open Cosmetics in the launcher or in-game to preview and equip your updated capes.
+# Version 1.37 - Performance, Cosmetics & Launcher Updates
+- New cosmetics available: Reactor, Synthwave, Sakura, Aurora, Crimson Rift, Cyan Rift, Pink Rift, Obsidian Stardust, Word Search, and Word Search White capes, plus the Wave and Se Me Nota emotes.
+> Open Cosmetics in the launcher or in-game to preview and equip them.
+- Your currently equipped cape (including animated capes) now displays on your 3D character in the launcher, and cosmetic unlocks update live much faster.
+- Added a Report on GitHub button in Help & Support to submit bug reports with your client info pre-filled.
+- Improved Vulkan and OpenGL FPS and 1% lows, with new Low-Pause GC and Direct Fullscreen Present options in Settings.
 
 # Version 1.36 - Full Themes & Smaller Updates
 - Your theme now colors every screen on all versions, including the title screen, emote wheel, pause menu, Options and other Minecraft menus.
