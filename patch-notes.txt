@@ -1,21 +1,27 @@
-; The patch notes of Doomsday Client. The launcher shows them once after an update, when the first # title is a new one.
+; The patch notes of Talon Client. The launcher shows them once after an update, when the first # title is a new one.
 ; Newest update on top. A line with # is the title, - is something new, > says how it works. Lines with ; are not shown.
 ; Only what players notice belongs here (new mods, menus, HUDs, capes...), not fixes for the owner or developers.
+
+# Version 1.37 - Talon Client Rebrand
+- Rebranded Doomsday Client to Talon Client with a new crimson red theme, logo, launcher design, and Discord Rich Presence across all four Minecraft versions.
+- Redesigned all rank capes (Owner, Admin, Moderator, Early Access, YouTuber, and Talon) with a darker soft-blurred monogram pattern and matching rank nametag icons.
+- Replaced the older Galaxy capes with four new animated space capes (Crimson Rift, Cyan Rift, Pink Rift, and Obsidian Stardust), updated the animated Word Search cape to red and white spelling TALON, and added a swapped Word Search White cape.
+> Open Cosmetics in the launcher or in-game to preview and equip your updated capes.
 
 # Version 1.36 - Full Themes & Smaller Updates
 - Your theme now colors every screen on all versions, including the title screen, emote wheel, pause menu, Options and other Minecraft menus.
 > Open Right Shift -> Settings -> Appearance to pick a theme, or toggle Game menus to switch back to plain Minecraft menus.
-- Added the Doomsday logo and world/server card to the pause menu on 26.2 and 26.4.1.
+- Added the Talon logo and world/server card to the pause menu on 26.2 and 26.4.1.
 - Fixed an inventory portrait crash on 26.4.1.
 - Added macOS (Apple Silicon & Intel) launcher support with Vulkan enabled via Metal/MoltenVK on 26.2 and 26.4.1 (and automatic OpenGL on 1.8.9 and 1.7.10).
-> Mac players can unzip the Mac/Linux package and run Start Mac.command or sh start.sh.
+> Mac players can unzip the Mac/Linux package and run sh start.sh.
 - Replaced leftover purple in the default green theme on 1.8.9 and 1.7.10.
 - The Windows download is almost half the size, first-time setup downloads much less, and future updates download only what changed instead of whole mod files.
 
 # Version 1.35 - Bug Fixes
 - Fixed desktop sound and microphone recording not working in replays on 1.8.9 and 1.7.10.
 > Both are off by default. Turn them on in Right Shift -> Mods -> Instant Replay.
-- Fixed the Replay screens losing their Doomsday look on 1.8.9 and 1.7.10.
+- Fixed the Replay screens losing their Talon look on 1.8.9 and 1.7.10.
 - Fixed a performance feature turning itself off on 1.8.9 with the OpenGL renderer.
 - Fixed hard-to-read text in the Frost theme and on the Reset HUD button on 26.2 and 26.4.1.
 - Fixed the default FPS, CPS, Team and Armor HUDs overlapping on 26.2 and 26.4.1.
@@ -26,11 +32,11 @@
 - Reworked Motion Blur on 1.8.9 and 1.7.10 to feel like the classic PvP clients, with a Classic trail and a Smooth blend mode.
 - Simplified its settings to Mode, Amount and Blur while in menus, with everything else under Advanced.
 > Open Right Shift -> Mods -> Motion Blur. On 1.8.9 and 1.7.10, turn on Same trail at any FPS under Advanced for the old trail length.
-- Your theme now also colors the Doomsday logo, the Right Shift menus and the Cosmetics screen.
+- Your theme now also colors the Talon logo, the Right Shift menus and the Cosmetics screen.
 > Open Right Shift -> Settings -> Appearance to pick a theme.
 
 # Version 1.33 - Multi-Account Support, Menu Polish & Inventory Fix
-- Added dual-client support so you can run up to 2 Doomsday Client instances at the same time on different Minecraft accounts.
+- Added dual-client support so you can run up to 2 Talon Client instances at the same time on different Minecraft accounts.
 - Enabled drop shadows on nametags by default across all versions, with a Text shadow toggle inside the Nametags module to turn it off or on anytime.
 > Open Right Shift -> Mods -> Nametags to toggle Text shadow.
 - Fixed the player model rendering inside-out (with capes drawing over armor) in the inventory screen across 1.7.10, 1.8.9, 26.2, and 26.4.1.
