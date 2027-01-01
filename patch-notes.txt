@@ -2,6 +2,15 @@
 ; Newest update on top. A line with # is the title, - is something new, > says how it works. Lines with ; are not shown.
 ; Only what players notice belongs here (new mods, menus, HUDs, capes...), not fixes for the owner or developers.
 
+# Version 1.35 - Bug Fixes
+- Fixed desktop sound and microphone recording not working in replays on 1.8.9 and 1.7.10.
+> Both are off by default. Turn them on in Right Shift -> Mods -> Instant Replay.
+- Fixed the Replay screens losing their Doomsday look on 1.8.9 and 1.7.10.
+- Fixed a performance feature turning itself off on 1.8.9 with the OpenGL renderer.
+- Fixed hard-to-read text in the Frost theme and on the Reset HUD button on 26.2 and 26.4.1.
+- Fixed the default FPS, CPS, Team and Armor HUDs overlapping on 26.2 and 26.4.1.
+> Your own HUD layout stays as it is. Use Reset HUD if you want the new default spots.
+
 # Version 1.34 - Classic Motion Blur & Matching Themes
 - Added Motion Blur to 26.2 and 26.4.1.
 - Reworked Motion Blur on 1.8.9 and 1.7.10 to feel like the classic PvP clients, with a Classic trail and a Smooth blend mode.
