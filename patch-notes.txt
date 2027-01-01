@@ -7,6 +7,8 @@
 > Open Right Shift -> Settings -> Appearance to pick a theme, or toggle Game menus to switch back to plain Minecraft menus.
 - Added the Doomsday logo and world/server card to the pause menu on 26.2 and 26.4.1.
 - Fixed an inventory portrait crash on 26.4.1.
+- Added macOS (Apple Silicon & Intel) launcher support with Vulkan enabled via Metal/MoltenVK on 26.2 and 26.4.1 (and automatic OpenGL on 1.8.9 and 1.7.10).
+> Mac players can unzip the Mac/Linux package and run Start Mac.command or sh start.sh.
 - Replaced leftover purple in the default green theme on 1.8.9 and 1.7.10.
 - The Windows download is almost half the size, first-time setup downloads much less, and future updates download only what changed instead of whole mod files.
 
