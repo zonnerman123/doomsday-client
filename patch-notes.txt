@@ -6,6 +6,7 @@
 - Rebranded Doomsday Client to Talon Client with a new crimson red theme, logo, launcher design, and Discord Rich Presence across all four Minecraft versions.
 - Redesigned all rank capes (Owner, Admin, Moderator, Early Access, YouTuber, and Talon) with a darker soft-blurred monogram pattern and matching rank nametag icons.
 - Replaced the older Galaxy capes with four new animated space capes (Crimson Rift, Cyan Rift, Pink Rift, and Obsidian Stardust), updated the animated Word Search cape to red and white spelling TALON, and added a swapped Word Search White cape.
+- Logos now have a soft shadow that gives them depth.
 > Open Cosmetics in the launcher or in-game to preview and equip your updated capes.
 
 # Version 1.36 - Full Themes & Smaller Updates
