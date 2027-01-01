@@ -2,6 +2,14 @@
 ; Newest update on top. A line with # is the title, - is something new, > says how it works. Lines with ; are not shown.
 ; Only what players notice belongs here (new mods, menus, HUDs, capes...), not fixes for the owner or developers.
 
+# Version 1.36 - Full Themes & Smaller Updates
+- Your theme now colors every screen on all versions, including the title screen, emote wheel, pause menu, Options and other Minecraft menus.
+> Open Right Shift -> Settings -> Appearance to pick a theme, or toggle Game menus to switch back to plain Minecraft menus.
+- Added the Doomsday logo and world/server card to the pause menu on 26.2 and 26.4.1.
+- Fixed an inventory portrait crash on 26.4.1.
+- Replaced leftover purple in the default green theme on 1.8.9 and 1.7.10.
+- The Windows download is almost half the size, first-time setup downloads much less, and future updates download only what changed instead of whole mod files.
+
 # Version 1.35 - Bug Fixes
 - Fixed desktop sound and microphone recording not working in replays on 1.8.9 and 1.7.10.
 > Both are off by default. Turn them on in Right Shift -> Mods -> Instant Replay.
