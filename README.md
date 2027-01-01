@@ -14,7 +14,7 @@ Grab the latest official release directly from the [**Releases**](https://github
 2. On first launch it installs cleanly into `%LOCALAPPDATA%\Talon Client` and updates automatically when new releases ship.
 3. Sign in with your **official Microsoft account** (Microsoft OAuth — Talon never asks for or sees your password), choose your Minecraft version, and press **Launch Game**.
 
-> **Windows SmartScreen note:** Because Talon Client is an independent open-source client without a paid EV code-signing certificate yet, Windows may display *"Windows protected your PC"* on first run. Click **More info → Run anyway**, and feel free to scan the release on [VirusTotal](https://www.virustotal.com/gui/file/7ae55498b3d7d827e65c1438a0aeb22aa8acd34c06af2fcf1c652ca1122136f6).
+> **Windows SmartScreen note:** Because Talon Client is an independent open-source client without a paid EV code-signing certificate yet, Windows may display *"Windows protected your PC"* on first run. Click **More info → Run anyway**, and feel free to scan the release on [VirusTotal](https://www.virustotal.com/gui/file/7400db05a40661753fec47b14a44a99051fc65d95a53ee172774b902a40db417).
 
 ## License & Attribution
 
